@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preload" as="font" type="font/woff2" href="fonts/playfair-800-cyrillic.woff2" crossorigin>
+<link rel="preload" as="image" href="img/still-key.webp" fetchpriority="high">
 <title>Вскрытие замков Щучинск — квартиры и авто, круглосуточно</title>
 <meta name="description" content="Аварийное вскрытие замков в Щучинске и Боровом — 24/7. Квартиры, автомобили, гаражи, сейфы. Без повреждения двери, цена по телефону. Звоните: +7 775 569 9970">
 <meta property="og:type" content="website">
@@ -138,6 +139,26 @@
 
   /* Постер */
   .poster { padding: 64px 0 56px; }
+  .poster-grid {
+    display: grid; grid-template-columns: 1fr; gap: 36px; align-items: center;
+  }
+  @media (min-width: 760px) {
+    .poster-grid { grid-template-columns: 1fr 296px; gap: 56px; }
+  }
+  .clip {
+    margin: 0; justify-self: center;
+    transform: rotate(-2.4deg);
+    border: 3px solid var(--rule);
+    background: var(--paper-2);
+    padding: 10px 10px 14px;
+    max-width: 296px;
+  }
+  .clip img { display: block; width: 100%; height: auto; }
+  .clip figcaption {
+    margin-top: 8px; font-size: 12.5px; color: var(--ink-faint);
+    text-transform: uppercase; letter-spacing: .12em; text-align: center;
+  }
+  @media (max-width: 759px) { .clip { max-width: 230px; transform: rotate(-1.6deg); } }
   .poster .over {
     font-size: 13px; font-weight: 600; text-transform: uppercase;
     letter-spacing: .22em; color: var(--ink-soft); margin-bottom: 26px;
@@ -324,6 +345,8 @@
   <div class="wrap">
     <div class="poster">
       <p class="over">Аварийная служба <b>·</b> Щучинск — Боровое — Бурабай <b>·</b> 24/7</p>
+      <div class="poster-grid">
+      <div>
       <h1>Откроем<br>замок <span class="red">без&nbsp;взлома.</span></h1>
       <div class="tail">
         <p class="lead">Захлопнулась дверь, ключи в машине, замёрз замок. Мастер приедет за <b>20–30 минут</b> — квартира, авто, гараж или сейф откроются аккуратно, замок в большинстве случаев останется рабочим.</p>
@@ -337,6 +360,14 @@
             WhatsApp
           </a>
         </div>
+      </div>
+      </div>
+      <figure class="clip">
+        <img src="img/still-key.webp" width="740" height="920"
+             alt="Латунный ключ и навесной замок на бумаге"
+             fetchpriority="high">
+        <figcaption>Откроем · подберём · заменим</figcaption>
+      </figure>
       </div>
     </div>
   </div>
