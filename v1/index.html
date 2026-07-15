@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="preload" as="image" href="img/hero-lock.webp" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="fonts/oswald-600-cyrillic.woff2" crossorigin>
+<title>Вскрытие замков Щучинск — квартиры и авто, круглосуточно</title>
+<meta name="description" content="Аварийное вскрытие замков в Щучинске и Боровом — 24/7. Квартиры, автомобили, гаражи, сейфы. Без повреждения двери, цена по телефону. Звоните: +7 775 569 9970">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Вскрытие замков Щучинск — квартиры и авто, круглосуточно">
+<meta property="og:description" content="Откроем без повреждений. Мастер приедет за 20–30 минут. Цена фиксируется по телефону. Звоните: +7 775 569 9970">
+<meta property="og:image" content="https://alexmoldakov.github.io/vskrytie-zamkov-shchuchinsk/v1/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2315130F'/%3E%3Ccircle cx='24' cy='32' r='11' fill='none' stroke='%23D9A441' stroke-width='6'/%3E%3Cpath d='M33 29 H56 V35 H50 V42 H44 V35 H33 Z' fill='%23D9A441'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Locksmith",
+  "name": "Вскрытие замков Щучинск",
+  "description": "Круглосуточное аварийное вскрытие замков: квартиры, дома, автомобили, гаражи, сейфы. Щучинск, Боровое, Бурабай.",
+  "telephone": "+77755699970",
+  "openingHours": "Mo-Su 00:00-24:00",
+  "areaServed": [
+    {"@type": "City", "name": "Щучинск"},
+    {"@type": "Place", "name": "Боровое (Бурабай)"}
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Щучинск",
+    "addressRegion": "Акмолинская область",
+    "addressCountry": "KZ"
+  }
+}
+</script>
+<style>
+  @font-face {
+    font-family: "Oswald";
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url("fonts/oswald-600-cyrillic.woff2") format("woff2");
+    unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+  }
+  @font-face {
+    font-family: "Oswald";
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url("fonts/oswald-600-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+
+  :root {
+    --bg: #F0EEE9;
+    --surface: #FFFFFF;
+    --ink: #191613;
+    --ink-soft: #57504A;
+    --ink-faint: #837B72;
+    --brass: #96690F;
+    --brass-fill: #C9962F;
+    --brass-ink: #1C1200;
+    --line: #DCD6CC;
+    --dark-strip: #191613;
+    --green: #14683A;
+    --shadow: 0 2px 12px rgba(25, 22, 19, .10);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #15130F;
+      --surface: #201D17;
+      --ink: #F4F1EA;
+      --ink-soft: #BCB3A3;
+      --ink-faint: #8A8172;
+      --brass: #D9A441;
+      --brass-fill: #D9A441;
+      --brass-ink: #1C1200;
+      --line: #353026;
+      --dark-strip: #0C0A07;
+      --green: #3DBA72;
+      --shadow: 0 2px 14px rgba(0, 0, 0, .45);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #15130F;
+    --surface: #201D17;
+    --ink: #F4F1EA;
+    --ink-soft: #BCB3A3;
+    --ink-faint: #8A8172;
+    --brass: #D9A441;
+    --brass-fill: #D9A441;
+    --brass-ink: #1C1200;
+    --line: #353026;
+    --dark-strip: #0C0A07;
+    --green: #3DBA72;
+    --shadow: 0 2px 14px rgba(0, 0, 0, .45);
+  }
+  :root[data-theme="light"] {
+    --bg: #F0EEE9;
+    --surface: #FFFFFF;
+    --ink: #191613;
+    --ink-soft: #57504A;
+    --ink-faint: #837B72;
+    --brass: #96690F;
+    --brass-fill: #C9962F;
+    --brass-ink: #1C1200;
+    --line: #DCD6CC;
+    --dark-strip: #191613;
+    --green: #14683A;
+    --shadow: 0 2px 12px rgba(25, 22, 19, .10);
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 400 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding-bottom: 84px;
+  }
+  @media (min-width: 720px) { body { padding-bottom: 0; } }
+
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+
+  /* Ключевая нарезка — как бородка ключа */
+  .keybit {
+    height: 8px; background: var(--dark-strip);
+    background-image: repeating-linear-gradient(90deg,
+      var(--brass-fill) 0 22px, transparent 22px 30px,
+      var(--brass-fill) 30px 44px, transparent 44px 58px);
+    background-size: 58px 5px;
+    background-repeat: repeat-x;
+    background-position: 0 bottom;
+  }
+
+  header .wrap {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 12px; padding-top: 14px; padding-bottom: 14px;
+  }
+  .brand {
+    font: 600 16px/1.2 "Oswald", system-ui, sans-serif;
+    text-transform: uppercase; letter-spacing: .06em;
+  }
+  .brand .dot { color: var(--brass); }
+  .head-phone {
+    font-weight: 800; font-size: 17px; color: var(--ink);
+    text-decoration: none; white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+  .head-phone small {
+    display: block; font-weight: 500; font-size: 11px;
+    color: var(--green); text-transform: uppercase; letter-spacing: .08em;
+    text-align: right;
+  }
+
+  /* Герой */
+  .hero-bleed {
+    background:
+      linear-gradient(90deg, rgba(14, 11, 7, .88) 0%, rgba(14, 11, 7, .62) 52%, rgba(14, 11, 7, .30) 100%),
+      #0E0B07 url("img/hero-lock.webp") right center / cover no-repeat;
+    color: #F4F1EA;
+  }
+  .hero { padding: 52px 0 56px; }
+  .hero .kicker {
+    display: inline-block; font-size: 12px; font-weight: 700;
+    text-transform: uppercase; letter-spacing: .14em; color: #D9A441;
+    margin-bottom: 14px;
+  }
+  h1 {
+    margin: 0 0 14px;
+    font: 600 clamp(36px, 7.4vw, 60px)/1.06 "Oswald", system-ui, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: .015em;
+    text-wrap: balance;
+  }
+  h1 .brass-t { color: #D9A441; }
+  .hero p.lead {
+    margin: 0 0 28px; max-width: 30em;
+    font-size: 19px; color: #D8D2C6; text-wrap: pretty;
+  }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: stretch; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    border-radius: 8px; text-decoration: none;
+    font-weight: 800; font-size: 19px;
+    padding: 18px 28px;
+    transition: transform .08s ease;
+  }
+  .btn:active { transform: scale(.97); }
+  .btn-call { background: var(--brass-fill); color: var(--brass-ink); box-shadow: var(--shadow); }
+  .btn-wa { background: var(--surface); color: var(--ink); border: 2px solid var(--line); }
+  .hero-bleed .btn-call { background: #D9A441; color: #1C1200; }
+  .hero-bleed .btn-wa {
+    background: rgba(255, 255, 255, .10);
+    border-color: rgba(255, 255, 255, .35);
+    color: #FFFFFF;
+    backdrop-filter: blur(4px);
+  }
+  .btn svg { flex: none; }
+  .hero .facts {
+    display: flex; flex-wrap: wrap; gap: 8px 22px;
+    margin-top: 26px; padding: 0; list-style: none;
+    font-size: 15px; color: #CFC8BA;
+  }
+  .hero .facts li::before { content: "— "; color: #D9A441; font-weight: 700; }
+
+  section { padding: 44px 0; border-top: 1px solid var(--line); }
+  h2 {
+    margin: 0 0 8px;
+    font: 600 clamp(26px, 4.8vw, 34px)/1.15 "Oswald", system-ui, sans-serif;
+    text-transform: uppercase; letter-spacing: .02em;
+    text-wrap: balance;
+  }
+  .sub { margin: 0 0 28px; color: var(--ink-soft); max-width: 38em; }
+
+  .services { display: grid; gap: 12px; grid-template-columns: 1fr; }
+  @media (min-width: 640px) { .services { grid-template-columns: repeat(3, 1fr); } }
+  .service {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+    padding: 18px 18px 16px; box-shadow: var(--shadow);
+  }
+  .service b { display: block; font-size: 17px; margin-bottom: 4px; }
+  .service span { color: var(--ink-soft); font-size: 15px; }
+
+  .photo { margin: 20px 0 0; }
+  .photo img {
+    display: block; width: 100%; height: auto;
+    border-radius: 10px; border: 1px solid var(--line); box-shadow: var(--shadow);
+  }
+  .photo figcaption { margin-top: 10px; font-size: 14px; color: var(--ink-faint); }
+
+  .steps { display: grid; gap: 14px; grid-template-columns: 1fr; counter-reset: step; padding: 0; margin: 0; list-style: none; }
+  @media (min-width: 640px) { .steps { grid-template-columns: repeat(3, 1fr); } }
+  .steps li {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+    padding: 18px; counter-increment: step; box-shadow: var(--shadow);
+  }
+  .steps li::before {
+    content: counter(step);
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 34px; height: 34px; border-radius: 8px; margin-bottom: 12px;
+    background: var(--brass-fill); color: var(--brass-ink);
+    font-weight: 900; font-size: 17px;
+  }
+  .steps b { display: block; margin-bottom: 4px; }
+  .steps span { color: var(--ink-soft); font-size: 15px; }
+
+  .trust { display: grid; gap: 12px; grid-template-columns: 1fr; }
+  @media (min-width: 640px) { .trust { grid-template-columns: repeat(2, 1fr); } }
+  .trust > div {
+    display: flex; gap: 14px; align-items: flex-start;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+    padding: 16px 18px;
+  }
+  .trust .mark {
+    flex: none; width: 6px; align-self: stretch; border-radius: 3px;
+    background: var(--brass-fill);
+  }
+  .trust b { display: block; margin-bottom: 2px; }
+  .trust span { color: var(--ink-soft); font-size: 15px; }
+
+  details {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+    padding: 0 18px; margin-bottom: 10px;
+  }
+  details summary {
+    cursor: pointer; font-weight: 700; padding: 15px 0; list-style: none;
+    display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  }
+  details summary::-webkit-details-marker { display: none; }
+  details summary::after { content: "+"; color: var(--brass); font-size: 22px; font-weight: 800; flex: none; }
+  details[open] summary::after { content: "–"; }
+  details p { margin: 0 0 16px; color: var(--ink-soft); }
+
+  .final { text-align: center; padding: 56px 0; }
+  .final .big-phone {
+    display: inline-block; text-decoration: none; color: var(--ink);
+    font-size: clamp(28px, 6vw, 44px); font-weight: 900;
+    font-variant-numeric: tabular-nums; letter-spacing: .01em;
+    margin: 10px 0 22px;
+  }
+  .final .big-phone:hover { color: var(--brass); }
+
+  footer {
+    border-top: 1px solid var(--line); padding: 26px 0 34px;
+    font-size: 14px; color: var(--ink-faint);
+  }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: space-between; }
+
+  .sticky-bar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
+    display: flex; gap: 10px; padding: 12px 14px calc(12px + env(safe-area-inset-bottom));
+    background: var(--surface); border-top: 1px solid var(--line);
+    box-shadow: 0 -4px 18px rgba(0,0,0,.18);
+  }
+  .sticky-bar .btn { flex: 1; padding: 14px 10px; font-size: 17px; }
+  @media (min-width: 720px) { .sticky-bar { display: none; } }
+
+  a:focus-visible, summary:focus-visible, .btn:focus-visible {
+    outline: 3px solid var(--brass); outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .btn { transition: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="keybit" aria-hidden="true"></div>
+
+<header>
+  <div class="wrap">
+    <div class="brand">Вскрытие замков<span class="dot">·</span>Щучинск</div>
+    <a class="head-phone" href="tel:+77755699970">+7 775 569 9970
+      <small>работаем сейчас</small>
+    </a>
+  </div>
+</header>
+
+<main>
+  <div class="hero-bleed">
+  <div class="wrap">
+    <div class="hero">
+      <span class="kicker">Щучинск · Боровое · Бурабай</span>
+      <h1>Откроем замок<br><span class="brass-t">без взлома</span></h1>
+      <p class="lead">Захлопнулась дверь, потерялись ключи, замёрз замок в машине — мастер приедет за 20–30 минут и откроет аккуратно, в большинстве случаев замок остаётся рабочим.</p>
+      <div class="cta-row">
+        <a class="btn btn-call" href="tel:+77755699970">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.5 2.9 3.7 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+          +7 775 569 9970
+        </a>
+        <a class="btn btn-wa" href="https://wa.me/77755699970?text=Нужно%20вскрыть%20замок.%20Адрес%3A%20" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-2.6-.8-4.8-2.6-6.2-5-.6-1-1-2.2-.9-3.3 0-.7.4-1.4.9-1.8.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .6l-.4.6c-.2.2-.3.4-.1.7.7 1.2 1.7 2.2 3 2.8.3.2.5.1.7-.1l.6-.7c.2-.2.4-.3.6-.2l2 1c.2.1.4.2.5.3.1.2.1.6-.1 1.1z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+      <ul class="facts">
+        <li>24/7, без выходных</li>
+        <li>выезд 20–30 минут</li>
+        <li>оплата наличными или Kaspi</li>
+      </ul>
+    </div>
+  </div>
+  </div>
+
+  <div class="wrap">
+
+    <section id="uslugi" aria-labelledby="uslugi-h">
+      <h2 id="uslugi-h">Что открываем</h2>
+      <p class="sub">Работаем с любыми замками — от простой межкомнатной двери до сейфа.</p>
+      <div class="services">
+        <div class="service"><b>Квартиры и дома</b><span>захлопнулась дверь, потерян ключ, сломался замок, заклинило ригель</span></div>
+        <div class="service"><b>Автомобили</b><span>ключи внутри, замёрз или сломался замок, потеряны ключи</span></div>
+        <div class="service"><b>Гаражи и сейфы</b><span>навесные, врезные, кодовые замки, забытые комбинации</span></div>
+      </div>
+      <figure class="photo">
+        <img src="img/car-lockout.webp" width="1200" height="801" loading="lazy"
+             alt="Мастер открывает замок автомобиля специальным инструментом зимним вечером">
+        <figcaption>Авто открываем без повреждения уплотнителей и краски — даже в мороз</figcaption>
+      </figure>
+    </section>
+
+    <section id="ceny" aria-labelledby="ceny-h">
+      <h2 id="ceny-h">Сколько стоит</h2>
+      <p class="sub">Скажите по телефону, какой замок и что случилось — сразу назовём точную цену. Она фиксируется до выезда и не меняется на месте.</p>
+      <div class="trust">
+        <div><span class="mark" aria-hidden="true"></span><div><b>Цена известна до выезда</b><span>Какую цену назвали по телефону — столько и заплатите. Сумма не вырастет, когда мастер уже приехал.</span></div></div>
+        <div><span class="mark" aria-hidden="true"></span><div><b>Без скрытых доплат</b><span>Выезд, работа, ночное время, мороз — всё уже в цене.</span></div></div>
+      </div>
+    </section>
+
+    <section id="kak" aria-labelledby="kak-h">
+      <h2 id="kak-h">Как это работает</h2>
+      <p class="sub">От звонка до открытой двери — обычно меньше часа.</p>
+      <ol class="steps">
+        <li><b>Позвоните или напишите</b><span>Скажите адрес и что за замок. Сразу назовём цену и время выезда.</span></li>
+        <li><b>Мастер выезжает</b><span>По Щучинску — 20–30 минут, Боровое и Бурабай — до 40 минут.</span></li>
+        <li><b>Открываем при вас</b><span>Аккуратно, профессиональным инструментом. Перед работой сверяем документы на жильё или авто.</span></li>
+      </ol>
+    </section>
+
+    <section id="dover" aria-labelledby="dover-h">
+      <h2 id="dover-h">Почему нас рекомендуют</h2>
+      <div class="trust" style="margin-top:24px">
+        <div><span class="mark" aria-hidden="true"></span><div><b>Без повреждений</b><span>В большинстве случаев замок и дверь остаются целыми — открываем манипуляцией, не ломом.</span></div></div>
+        <div><span class="mark" aria-hidden="true"></span><div><b>Только законно</b><span>Открываем при подтверждении права: удостоверение с пропиской, техпаспорт авто. Это защита и для вас.</span></div></div>
+        <div><span class="mark" aria-hidden="true"></span><div><b>Kaspi или наличные</b><span>Как удобно. Чек — по запросу.</span></div></div>
+        <div><span class="mark" aria-hidden="true"></span><div><b>Свои в городе</b><span>Местный мастер: приедем по адресу «второй подъезд за магазином» без навигатора.</span></div></div>
+      </div>
+    </section>
+
+    <section id="faq" aria-labelledby="faq-h">
+      <h2 id="faq-h">Частые вопросы</h2>
+      <div style="margin-top:24px">
+        <details>
+          <summary>Дверь или замок повредятся?</summary>
+          <p>В большинстве случаев — нет: открываем отмычками и специнструментом, замок остаётся рабочим. Если замок сломан и вскрыть без повреждений невозможно, предупредим до начала работы и поможем с заменой.</p>
+        </details>
+        <details>
+          <summary>Какие документы нужны?</summary>
+          <p>Для квартиры — удостоверение с пропиской по адресу. Для авто — техпаспорт. Если документы заперты внутри, открываем в присутствии соседей или участкового — это защищает и вас, и нас.</p>
+        </details>
+        <details>
+          <summary>Ключи остались в машине, двигатель работает — быстро приедете?</summary>
+          <p>Такие вызовы берём в первую очередь. Скажите при звонке — мастер выедет немедленно.</p>
+        </details>
+        <details>
+          <summary>Сможете открыть сейф с забытым кодом?</summary>
+          <p>Да, работаем с механическими и кодовыми сейфами. Понадобятся документы, подтверждающие, что сейф ваш.</p>
+        </details>
+      </div>
+    </section>
+
+    <div class="final">
+      <h2>Дверь не открывается? Звоните</h2>
+      <a class="big-phone" href="tel:+77755699970">+7 775 569 9970</a>
+      <div class="cta-row" style="justify-content:center">
+        <a class="btn btn-call" href="tel:+77755699970">Позвонить</a>
+        <a class="btn btn-wa" href="https://wa.me/77755699970?text=Нужно%20вскрыть%20замок.%20Адрес%3A%20" rel="noopener">Написать в WhatsApp</a>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<div class="keybit" aria-hidden="true"></div>
+
+<footer>
+  <div class="wrap">
+    <span>Вскрытие замков Щучинск — круглосуточная аварийная служба</span>
+    <span>Щучинск, Акмолинская область · <a href="tel:+77755699970" style="color:inherit; display:inline-block; padding:12px 4px; margin:-12px -4px">+7 775 569 9970</a></span>
+  </div>
+</footer>
+
+<div class="sticky-bar">
+  <a class="btn btn-call" href="tel:+77755699970">Позвонить</a>
+  <a class="btn btn-wa" href="https://wa.me/77755699970?text=Нужно%20вскрыть%20замок.%20Адрес%3A%20" rel="noopener">WhatsApp</a>
+</div>
+
+</body>
+</html>
